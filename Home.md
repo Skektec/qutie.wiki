@@ -1,2 +1,2 @@
-## Welcome to the qutie wiki!
+## Welcome to the Qutie wiki!
 
