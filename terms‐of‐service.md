@@ -18,7 +18,7 @@ You use the bot at your own risk.
 Violating these terms may result in temporary or permanent bans from using Qutie.
 These terms may be updated at any time. Continued use of the bot after changes constitutes acceptance.
 
-You also agree to the following terms of use by partners:
+### You also agree to the following terms of use by partners:
 
 [Discord Terms](https://discord.com/developers/docs/legal)
 [Mistral.Ai Terms](https://mistral.ai/en/terms)
