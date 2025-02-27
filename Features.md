@@ -30,4 +30,12 @@ These where added mostly as a proof of concept, I will make them slash commands 
 Jarvis
 - Saying jarvis <something> will send the sentence to Mistral Ai which will attempt to interpret what command you want to run.
   - Currently there is only really gif commands working
+
+Reposts
 - There is also Ai repost detection, this will attempt to determine if a message with an embed is a repost or not.
+
+### Misc
+
+- Saying *certain* words will trigger the bot to send an emoji. Currently implemented:
+  - uwu
+  - blahaj
